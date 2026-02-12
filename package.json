@@ -59,7 +59,7 @@
     "input-otp": "^1.2.4",
     "ky": "^1.7.2",
     "lucide-react": "^0.453.0",
-    "next": "^15.1.6",
+    "next": "15.1.11",
     "next-auth": "^5.0.0-beta.25",
     "next-nprogress-bar": "^2.3.14",
     "next-themes": "^0.3.0",
